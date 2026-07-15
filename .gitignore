@@ -1,0 +1,7 @@
+# Per-user plugin settings (Obsidian generates defaults on first run)
+data.json
+
+# Build / dependency artifacts (this repo ships the compiled main.js directly)
+node_modules/
+*.log
+.DS_Store
